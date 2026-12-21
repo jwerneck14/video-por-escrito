@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vídeo por Escrito</title>
+<meta name="description" content="Curso online para criar vídeos narrados conversando com a IA, do roteiro ao arquivo pronto.">
+<meta property="og:title" content="Faça vídeos sem gravar nada. Só escrevendo.">
+<meta property="og:description" content="Curso online para criar vídeos narrados com inteligência artificial, do zero.">
+<meta property="og:image" content="https://jwerneck14.github.io/video-por-escrito/img/previa.jpg">
+<meta property="og:url" content="https://jwerneck14.github.io/video-por-escrito/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jwerneck14.github.io/video-por-escrito/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--y:#ffd60a;--k:#111;--w:#fff;--r:#d7263d;--m:#4b4a45}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--w);color:var(--k);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2{font-stretch:88%;font-weight:850;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,68px)}h2{font-size:clamp(30px,4vw,48px)}h3{font-size:20px;line-height:1.2}
+img,video{max-width:100%;display:block}
+.band{padding:clamp(44px,6vw,88px) max(5vw,18px)}
+.in{max-width:1160px;margin:auto}
+.y{background:var(--y)}.k{background:var(--k);color:var(--w)}
+.lead{font-size:clamp(18px,1.7vw,21px);max-width:36em;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 28px;border-radius:6px;background:var(--k);color:var(--w);font-weight:750;font-size:19px;text-decoration:none;text-align:center}
+.btn:hover{background:#333}.k .btn{background:var(--y);color:var(--k)}.k .btn:hover{background:#ffe45c}
+.btn[aria-disabled=true]{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.small{font-size:15px;margin-top:12px}
+.brand{font-weight:850;font-size:19px;font-stretch:88%}
+.cta{margin-top:26px}
+.topo{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,340px);gap:clamp(28px,6vw,90px);align-items:center}
+.venda video{width:100%;aspect-ratio:9/16;border-radius:8px;background:#111;object-fit:cover}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,5vw,72px);align-items:center;margin-top:34px}
+.fr{display:grid;gap:4px}
+.fr button{all:unset;box-sizing:border-box;cursor:pointer;padding:11px 16px;border-radius:6px;font-size:clamp(18px,1.9vw,23px);line-height:1.3;color:#bdbab0;min-height:44px}
+.fr button:hover{color:var(--w)}.fr button[aria-pressed=true]{background:var(--y);color:var(--k);font-weight:650}
+.fr button:focus-visible{outline:3px solid var(--w)}
+.cena{aspect-ratio:9/16;border-radius:8px;overflow:hidden;background:#222}
+.cena img{width:100%;height:100%;object-fit:cover}
+.dois{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr);gap:clamp(18px,3vw,44px);align-items:center;margin-top:32px}
+.dois figure{margin:0;align-self:start}.dois video{width:100%;aspect-ratio:9/16;border-radius:8px;background:#000;object-fit:cover}figcaption{font-size:16px;color:var(--m);margin-top:12px}figcaption b{display:block;font-size:20px;color:var(--k)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);margin-top:32px}
+.ct ul{padding-left:1.15em;margin-top:12px;display:grid;gap:9px}
+ol.mod{list-style:none;padding:0;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.mod li{border-top:2px solid var(--k);padding:18px 0 22px}.mod p{color:var(--m);margin-top:5px}
+.of{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.of ul{padding-left:1.15em;margin-top:20px;display:grid;gap:9px}
+.pr{background:var(--w);padding:clamp(24px,3vw,40px);border-radius:8px}
+.pr strong{display:block;font-size:clamp(58px,7vw,86px);line-height:1;font-stretch:88%;font-weight:850;letter-spacing:-.03em;margin:8px 0 12px}
+.pr .btn{width:100%;margin-top:20px}
+details{border-top:2px solid var(--k);padding:4px 0}details:last-child{border-bottom:2px solid var(--k)}
+summary{cursor:pointer;font-weight:700;font-size:19px;padding:15px 0;min-height:44px}details p{padding:0 0 20px;max-width:42em;color:var(--m)}
+.faq{margin-top:28px}
+footer{padding:30px max(5vw,18px);font-size:14px;color:var(--m)}footer p{max-width:70em;margin:0 auto 8px}
+@media(max-width:760px){.topo,.demo,.of,.ct,ol.mod{grid-template-columns:minmax(0,1fr)}.cena{max-width:290px;width:100%;margin:auto;order:-1}.dois{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dois>div{grid-column:1/-1}.venda{max-width:300px;width:100%;margin:auto}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="band y">
+  <div class="in topo">
+    <div>
+      <p class="brand">Vídeo por Escrito</p>
+      <h1 style="margin-top:22px">Faça vídeos sem gravar nada. Só escrevendo.</h1>
+      <p class="lead">Um curso para criar vídeos narrados com inteligência artificial, do zero. Você escreve em português, a IA monta. Serve para canal dark, para curiosidades e para o seu negócio.</p>
+      <div class="cta"><a class="btn" href="#oferta">Quero criar meus vídeos</a><p class="small">9 videoaulas curtas e o programa que monta os vídeos. 15 dias de garantia.</p></div>
+    </div>
+    <div class="venda"><video id="venda" controls playsinline preload="metadata" poster="img/venda.jpg" src="venda.mp4" aria-label="Vídeo de apresentação do curso"></video><p class="small">Este vídeo foi montado com o programa do curso.</p></div>
+  </div>
+</header>
+
+<section class="band k">
+  <div class="in">
+    <h2>Toque em uma frase e veja a cena que ela virou</h2>
+    <p class="lead">Este é um trecho do roteiro de um vídeo do nosso canal de curiosidades.</p>
+    <div class="demo"><div class="fr" id="fr"></div><div class="cena"><img id="cena" src="img/lua-0.jpg" alt="Lua cheia enorme atrás de um morro" width="620" height="1100"></div></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2 style="max-width:16em">O mesmo roteiro, em dois estilos</h2>
+    <p class="lead">Mesmas frases, mesma voz. O que muda é o que você pede: imagem de cinema ou animação em 3D. O curso ensina os dois.</p>
+    <div class="dois">
+      <figure><video controls preload="none" playsinline poster="img/lua-3.jpg" src="lua.mp4" aria-label="Vídeo da Lua com imagens de cinema"></video><figcaption><b>Imagens de cinema</b>Bom para histórias reais e drama. 35 segundos.</figcaption></figure>
+      <figure><video controls preload="none" playsinline poster="img/lua-3d.jpg" src="lua-3d.mp4" aria-label="Vídeo da Lua animado em 3D"></video><figcaption><b>Animação em 3D</b>Bom para explicar e fazer rir. 17 segundos.</figcaption></figure>
+      <div><p class="lead" style="margin-top:0">Os dois vão junto no curso, abertos, para você mexer. A voz é clonada, com autorização do dono dela.</p><p class="lead">Nem tudo sai certo de primeira. Assistir, dizer o que ficou ruim e pedir o conserto é metade do trabalho. O curso ensina essa metade também.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band y">
+  <div class="in">
+    <h2 style="max-width:17em">Você não parou por falta de ideia. Parou porque editar cansa.</h2>
+    <div class="ct">
+      <div><h3>Isto é para você se</h3><ul><li>você quer ter um canal ou perfil, mas não quer aparecer</li><li>você já tentou editar e largou no meio</li><li>o seu negócio precisa de vídeo e ninguém tem tempo de fazer</li></ul></div>
+      <div><h3>Isto não é para você se</h3><ul><li>você procura dinheiro rápido ou promessa de viral</li><li>você quer apertar um botão e não revisar nada</li><li>você só tem o celular: as aulas usam um computador</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>9 aulas curtas, do computador zerado ao 3D</h2>
+    <ol class="mod" id="mod"></ol>
+  </div>
+</section>
+
+<section class="band y" id="oferta">
+  <div class="in of">
+    <div>
+      <h2>Turma fundadora: 20 vagas</h2>
+      <p class="lead">A primeira turma é pequena para que cada aluno tenha resposta de perto. Este é o preço de lançamento. Depois ele sobe para R$ 97.</p>
+      <ul><li>9 videoaulas diretas, 16 minutos no total, para seguir com o computador ligado</li><li>O programa que monta os vídeos, para Windows</li><li>Os pedidos prontos de cada etapa, para copiar e colar</li><li>Dois vídeos de exemplo abertos: cinema e 3D</li><li>A lista de revisão e o plano dos primeiros 30 dias</li><li><b>As próximas aulas, sem pagar mais:</b> criar sites e anunciar com IA. Elas ainda não têm data.</li></ul>
+    </div>
+    <div class="pr">
+      <p>Pagamento único</p><strong>R$ 47</strong>
+      <p><b>15 dias de garantia.</b> Se não for para você, mande uma mensagem e receba todo o dinheiro de volta.</p>
+      <a class="btn" data-buy href="#oferta">Quero minha vaga</a>
+      <p class="small">O Claude e a voz por IA são pagos à parte. O curso mostra o que contratar e o que dá para fazer sem pagar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Perguntas de quem está em dúvida</h2>
+    <div class="faq">
+      <details open><summary>Preciso gravar ou aparecer?</summary><p>Não. As cenas são imagens criadas por IA ou animações em 3D, e a voz pode ser a sua, gravada no celular, ou clonada. Se você já grava e só quer cortar as pausas, este curso não é o certo para você.</p></details>
+      <details><summary>Preciso saber programar?</summary><p>Não. Você escreve em português e segue as aulas. Quando aparece algo técnico, a aula mostra onde clicar e o que escrever.</p></details>
+      <details><summary>O que eu pago além do curso?</summary><p>O curso usa o Claude Code, que precisa de um plano pago do Claude. A voz clonada também é paga. Você pode gravar a própria voz e usar imagens de ferramentas com uso gratuito, que têm limite por dia.</p></details>
+      <details><summary>Meu computador aguenta?</summary><p>O curso foi feito para Windows 10 ou 11. As imagens e a voz são criadas pela internet, então não precisa de placa de vídeo cara. A montagem e as cenas em 3D rodam no computador e demoram mais em máquinas antigas.</p></details>
+      <details><summary>Vou ganhar dinheiro ou seguidores?</summary><p>Não podemos prometer isso, e desconfie de quem promete. Nossos próprios canais ainda são pequenos: a maioria dos vídeos fica perto de mil visualizações e um passou de 8 mil. O curso ensina a fazer o vídeo.</p></details>
+      <details><summary>Posso clonar a voz de outra pessoa?</summary><p>Só com autorização dela. O curso ensina a usar a sua.</p></details>
+      <details><summary>Como funciona a garantia?</summary><p>Você tem 15 dias a partir da compra. Peça o reembolso nesse prazo e o valor volta inteiro, sem precisar explicar.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band k">
+  <div class="in">
+    <h2 style="max-width:14em">A ideia você já tem. Escreva o primeiro vídeo.</h2>
+    <div class="cta"><a class="btn" data-buy href="#oferta">Quero minha vaga</a></div>
+  </div>
+</section>
+
+<footer><p>Vídeo por Escrito é um curso independente. Não é oficial nem tem ligação com a Anthropic, dona da marca Claude.</p><p>Resultados dependem do trabalho de cada aluno. As cenas desta página foram criadas com inteligência artificial.</p></footer>
+
+<script>{
+// CONFIGURAÇÃO: preencha aqui antes de publicar
+const CFG={checkout:'https://pay.kiwify.com.br/Nk13L6i',pixel:''}; // link do pagamento · número do Pixel da Meta
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+
+const frases=[
+["A Lua foge da Terra.",1,"A Terra vista por trás da Lua"],
+["Todo ano, ela se afasta três vírgula oito centímetros.",2,"Mão segurando uma régua com a Lua ao fundo"],
+["Os astronautas da Apollo deixaram espelhos na Lua.",3,"Astronauta instalando um painel de espelhos na Lua"],
+["Até hoje, cientistas disparam um laser daqui.",4,"Observatório disparando um laser verde até a Lua"],
+["O culpado é a maré.",5,"Mar agitado iluminado pela Lua"],
+["Há seiscentos milhões de anos, o dia durava só vinte e duas horas.",6,"Lua enorme sobre uma praia primitiva"],
+["Você descobriu isso com quantos anos?",7,"Rapaz olhando a Lua do alto de uma laje"]];
+$('#fr').innerHTML=frases.map((f,i)=>`<button type="button" id="frase-${i}" aria-pressed="false">${f[0]}</button>`).join('');
+const bs=$$('#fr button'),mostra=i=>{bs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('#cena').src=`img/lua-${frases[i][1]}.jpg`;$('#cena').alt=frases[i][2]};
+bs.forEach((b,i)=>b.onclick=()=>mostra(i));mostra(2);
+
+$('#mod').innerHTML=[
+["Preparar o computador","O Claude Code instalado e o primeiro pedido respondido."],
+["Pedir direito","Um pedido em 5 partes, para a IA entregar o que você imaginou."],
+["Roteiro que prende","30 segundos com gancho, explicação e um final que volta ao começo."],
+["Voz","A sua narração, gravada ou clonada."],
+["Cenas","8 imagens com o mesmo estilo, uma para cada frase."],
+["Montagem por texto","Legenda, título, movimento e música, feitos por pedido."],
+["Revisão","O que conferir antes de postar e como pedir o conserto."],
+["Postar e ler os números","Título, capa, calendário e o que olhar depois de 48 horas."],
+["Cenas em 3D","Uma cena que se mexe de verdade, descrita por você."]
+].map(m=>`<li><h3>${m[0]}</h3><p>${m[1]}</p></li>`).join('');
+
+// Pixel: só carrega se houver número e a pessoa não tiver pedido para não ser rastreada
+if(CFG.pixel&&navigator.doNotTrack!=='1'){const f=window.fbq=function(){f.callMethod?f.callMethod(...arguments):f.queue.push(arguments)};window._fbq=f;f.push=f;f.loaded=true;f.version='2.0';f.queue=[];const s=document.createElement('script');s.async=true;s.src='https://connect.facebook.net/en_US/fbevents.js';document.head.append(s);fbq('init',CFG.pixel);fbq('track','PageView')}
+const ev=(n,padrao)=>{if(window.fbq)fbq(padrao?'track':'trackCustom',n)};
+
+$('#venda').addEventListener('play',()=>ev('PlayVSL'),{once:true});
+
+// Leva as marcas do anúncio (utm) até o pagamento
+$$('[data-buy]').forEach(a=>{
+  if(!CFG.checkout){a.textContent='Inscrições em breve';a.setAttribute('aria-disabled','true');a.removeAttribute('href');return}
+  const u=new URL(CFG.checkout);new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid|src|sck)/.test(k))u.searchParams.set(k,v)});
+  a.href=u;a.addEventListener('click',()=>ev('InitiateCheckout',true))});
+const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){ev('ViewContent',true);io.disconnect()}},{threshold:.3});io.observe($('#oferta'));
+}</script>
+</body>
+</html>
