@@ -150,11 +150,11 @@ footer{padding:30px max(5vw,18px);font-size:14px;color:var(--m)}footer p{max-wid
   </div>
 </section>
 
-<footer><p>Vídeo por Escrito é um curso independente. Não é oficial nem tem ligação com a Anthropic, dona da marca Claude.</p><p>Resultados dependem do trabalho de cada aluno. As cenas desta página foram criadas com inteligência artificial.</p></footer>
+<footer><p>Vídeo por Escrito é um curso independente. Não é oficial nem tem ligação com a Anthropic, dona da marca Claude.</p><p>Resultados dependem do trabalho de cada aluno. As cenas desta página foram criadas com inteligência artificial.</p><p>Esta página usa o Pixel da Meta para medir visitas e anúncios. Se o seu navegador pedir para não ser rastreado, ele não carrega.</p></footer>
 
 <script>{
 // CONFIGURAÇÃO: preencha aqui antes de publicar
-const CFG={checkout:'https://pay.kiwify.com.br/Nk13L6i',pixel:''}; // link do pagamento · número do Pixel da Meta
+const CFG={checkout:'https://pay.kiwify.com.br/Nk13L6i',pixel:'1904143477254390'}; // link do pagamento · número do Pixel da Meta
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
 const frases=[
@@ -191,7 +191,7 @@ $('#venda').addEventListener('play',()=>ev('PlayVSL'),{once:true});
 $$('[data-buy]').forEach(a=>{
   if(!CFG.checkout){a.textContent='Inscrições em breve';a.setAttribute('aria-disabled','true');a.removeAttribute('href');return}
   const u=new URL(CFG.checkout);new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid|src|sck)/.test(k))u.searchParams.set(k,v)});
-  a.href=u;a.addEventListener('click',()=>ev('InitiateCheckout',true))});
+  a.href=u;a.addEventListener('click',()=>ev('CliqueComprar'))});
 const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){ev('ViewContent',true);io.disconnect()}},{threshold:.3});io.observe($('#oferta'));
 }</script>
 </body>
