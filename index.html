@@ -185,13 +185,20 @@ $('#mod').innerHTML=[
 if(CFG.pixel&&navigator.doNotTrack!=='1'){const f=window.fbq=function(){f.callMethod?f.callMethod(...arguments):f.queue.push(arguments)};window._fbq=f;f.push=f;f.loaded=true;f.version='2.0';f.queue=[];const s=document.createElement('script');s.async=true;s.src='https://connect.facebook.net/en_US/fbevents.js';document.head.append(s);fbq('init',CFG.pixel);fbq('track','PageView')}
 const ev=(n,padrao)=>{if(window.fbq)fbq(padrao?'track':'trackCustom',n)};
 
+// De onde a pessoa veio: cada link marcado (utm) vira um evento com nome próprio no contador
+const origem=(()=>{const q=new URLSearchParams(location.search),s=(q.get('utm_source')||'').toLowerCase(),c=(q.get('utm_campaign')||'').toLowerCase();
+  if(s==='fb')return'Anuncio';
+  const r={youtube:'YouTube',instagram:'Instagram'}[s];
+  return r?r+(c==='cj'?'_CJ':c==='ue'?'_Ue':''):'Direto'})();
+ev('Veio_'+origem);
+
 $('#venda').addEventListener('play',()=>ev('PlayVSL'),{once:true});
 
 // Leva as marcas do anúncio (utm) até o pagamento
 $$('[data-buy]').forEach(a=>{
   if(!CFG.checkout){a.textContent='Inscrições em breve';a.setAttribute('aria-disabled','true');a.removeAttribute('href');return}
   const u=new URL(CFG.checkout);new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid|src|sck)/.test(k))u.searchParams.set(k,v)});
-  a.href=u;a.addEventListener('click',()=>ev('CliqueComprar'))});
+  a.href=u;a.addEventListener('click',()=>{ev('CliqueComprar');ev('Comprar_'+origem)})});
 const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){ev('ViewContent',true);io.disconnect()}},{threshold:.3});io.observe($('#oferta'));
 }</script>
 </body>
